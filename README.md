@@ -1,18 +1,67 @@
 # RewindMax
 
-**Restore old home videos on your own Windows PC.** [中文说明](README.zh-CN.md)
+**Restore old home videos on your own Windows PC.** Free to try. [中文说明](README.zh-CN.md)
 
-![Left: the original 1999 tape. Right: the same frame after RewindMax.](images/church-en.jpg)
+**[Download](../../releases/latest)** | [Can my computer run it?](#can-my-computer-run-it) | [What it does](#what-it-does) | [How to use it](#how-to-use-it) | [Price](#free-trial-and-licence) | [Website](https://www.swshuzi.com/en/software/rewindmax/)
 
-RewindMax cleans up video from VHS tapes, DVDs and early camera phones. It removes interlacing lines and noise, enlarges the picture 2x or 4x, repairs tape dropouts, steadies shaky shots and makes motion smoother. When you open a video it looks for problems and suggests settings, and you can compare a few seconds before you process the whole file.
+![A VHS tape from 1999. Left of the yellow line is the original, right of it is the restored picture.](images/demo-church-en.webp)
+
+Family tapes, DVDs and early phone videos look blurry on today's screens, and anything that moves breaks up into lines. RewindMax cleans them up, brings back detail with AI and enlarges the picture.
+
+You do not need to know which setting does what. Open a video and RewindMax looks for problems and suggests the fixes. Compare a few seconds side by side, and process the whole video when you like the result.
 
 Everything runs on your computer. Your videos are never uploaded.
 
+## Interlacing lines, gone
+
+Old camcorders record the odd lines first, then the even ones. On a computer screen, everything that moves gets comb-like edges. Look at the number and the sleeve:
+
+![Interlacing lines on a moving shirt, before and after](images/demo-comb-en.webp)
+
+## What it does
+
+| | |
+|---|---|
+| **Enlarge** | Makes the picture 2x or 4x larger. You can also keep the size and only remove noise and compression marks |
+| **Remove interlacing** | Detects interlaced tapes and DVDs. Films that were transferred to video go back to their original 24 frames per second |
+| **Repair tapes** | Removes the short white streaks left by worn tape, and straightens lines that have slipped sideways |
+| **Stabilize** | Steadies handheld footage and keeps intended pans |
+| **Smoother motion** | Adds new frames in between, for 2x or 4x the frame rate |
+| **Slow motion** | Makes the video 2x or 4x as long without stutter. The sound keeps its pitch |
+| **Remove motion blur** | Sharpens areas smeared by fast movement. This step is slow |
+| **Sharpness and film grain** | Adjust both by hand |
+| **Convert to HDR** | Makes lights and skies brighter on an HDR screen. We have not checked it on a real HDR TV yet |
+| **Process a part** | Pick a start and an end on the timeline. Picture and sound are cut together |
+| **Batches** | Queue up many videos. If one fails, the rest carry on |
+
+There are two quality modes:
+
+- **Fast** stays true to the original. Best for video that is already fairly clear.
+- **High quality** is for old, blurry tapes. AI redraws details such as hair, fabric and leaves, so they may differ from the original. It is much slower and needs a stronger computer.
+
+It opens MP4, MKV, MOV, AVI, DV, WMV, FLV, WebM, MPG, VOB, TS, M2TS and other common formats, and saves H.264, H.265 or ProRes. The program is in English and Chinese.
+
+## How to use it
+
 ![RewindMax checking a 1999 tape](images/app-en.png)
 
-Moving pictures from old camcorders show comb lines on a computer screen. RewindMax removes them:
+1. **Drop a video into the window.** After a few seconds, "What we found" on the right lists the problems.
+2. **Click a typical moment on the timeline, then "Fix these and preview".** You get about 2 seconds of the result on top of the original. Drag the yellow line to compare.
+3. **Click "Start"** when you like it. The preview also tells you roughly how long the whole video will take.
 
-![Interlacing lines on a moving picture, before and after](images/comb-en.jpg)
+Your original video is never changed. The result is a new file next to it.
+
+## How long it takes
+
+Measured on our laptop with an RTX 5070 (12 GB):
+
+| Job | Time |
+|---|---|
+| 5-minute video tape, Fast mode, with stabilizing, sharpening and grain | 11 min |
+| 10 minutes of 1080p to 4K, Fast mode, with stabilizing | 34 min |
+| 5 minutes of 360p to 720p, High quality mode, while the graphics card was also running other tests | 37 min |
+
+Entry-level cards are much slower. Use a preview to get an estimate for your own computer.
 
 ## Can my computer run it?
 
@@ -63,7 +112,9 @@ The trial and the full version are the same program.
 
 To unlock the full version, click **Activate** and enter a licence key. This needs an internet connection once. After that it also works offline. It is a one-time purchase, not a subscription.
 
-Online payment is not open outside China yet. To buy a key, write to siweishuzi@163.com.
+The Personal version is CN¥99 for 1 computer, the Studio version is CN¥198 for 3 computers. Both come with 1 year of free updates, and the version you have keeps working after that.
+
+You cannot pay online from outside China yet. To buy a key, write to siweishuzi@163.com.
 
 ## What it cannot do
 
