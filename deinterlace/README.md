@@ -23,7 +23,7 @@ These archives match the binaries that ship with RewindMax.
 
 | Archive in `source/` | What it is | Licence |
 |---|---|---|
-| `vapoursynth_mvutensils-9.tar.gz` | mvutensils | GPL-2.0-or-later |
+| `vapoursynth_mvutensils-9.tar.gz` | mvutensils | GPL-2.0 (most files say "or later") |
 | `fftw-3.3.11.tar.gz` | FFTW, built into mvutensils | GPL-2.0-or-later |
 | `msys2-fftw/` | Build script and patches used for FFTW | see the files |
 | `zimg-67e0603.tar.gz` | zimg, built into mvutensils | WTFPL |
