@@ -1,0 +1,21 @@
+name: Problem / 遇到问题
+description: Something does not work / 软件用不了或结果不对
+body:
+  - type: markdown
+    attributes:
+      value: "**Do not post your licence key or private videos.** / **不要贴授权码和私人视频。**"
+  - type: input
+    id: gpu
+    attributes: {label: "Graphics card / 显卡型号", placeholder: "NVIDIA GeForce RTX 3060 12GB"}
+    validations: {required: true}
+  - type: input
+    id: system
+    attributes: {label: "Windows version and RAM / Windows 版本和内存", placeholder: "Windows 11 24H2, 16 GB"}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: "What happened / 发生了什么", description: "What you did, what you expected, what you saw / 做了什么，本来想要什么结果，看到了什么"}
+    validations: {required: true}
+  - type: textarea
+    id: details
+    attributes: {label: "Details from the error message / 错误提示里的“详细信息”"}

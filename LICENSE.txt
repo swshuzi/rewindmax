@@ -1,0 +1,22 @@
+This repository contains parts under different licences.
+
+1. deinterlace/
+   qtgmc_pipe.py is licensed under the GNU General Public License, version 2 or (at your option) any later version.
+   The archives in deinterlace/source keep the licences stated inside them. The text of the GPL version 2 is in
+   deinterlace/COPYING.
+
+2. RewindMax (the installer and data files attached to the releases)
+   Copyright (c) 2026 Xi'an Siwei Digital Technology Co., Ltd. All rights reserved.
+   RewindMax is proprietary software. You may download the unmodified release files and use the trial version free of
+   charge to process videos that are yours or that you have the right to process. A licence key is required to remove the
+   trial limits. You may not remove or bypass the trial limits, or sell or redistribute the release files.
+   This does not limit any right you have under the licences of the third-party components, including the GPL and LGPL
+   components, which you may study, change and replace under their own terms.
+   Terms of use: https://www.swshuzi.com/en/terms/
+
+3. Third-party components
+   See THIRD_PARTY_NOTICES.md.
+
+4. Images
+   The church footage is by Sokolov Video Shack, CC BY 3.0, cropped and restored. The rugby footage is in the public
+   domain. Everything else is Copyright (c) 2026 Xi'an Siwei Digital Technology Co., Ltd.
