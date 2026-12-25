@@ -1,5 +1,7 @@
 **Restore old home videos on your own Windows PC.** The first public release of RewindMax. [中文说明在下面](#zh)
 
+https://github.com/user-attachments/assets/2d051b8b-673a-4958-90e0-d175fd4c9ab0
+
 ![A VHS tape from 1999, original and restored](https://raw.githubusercontent.com/swshuzi/rewindmax/main/images/demo-church-en.webp)
 
 RewindMax cleans up VHS tapes, DVDs and early phone videos. Open a video, and it looks for problems and suggests the fixes. Compare a few seconds, then process the whole video. Nothing is uploaded.
@@ -41,6 +43,8 @@ Every feature, with a watermark on the result and up to 2 minutes per video. No 
 ## 重映 Max 1.0.0
 
 **在自己的 Windows 电脑上，把老录像修清楚。** 这是第一个公开版本。
+
+https://github.com/user-attachments/assets/6d0db7b3-ce4e-46bc-a6c6-e4d4efd69185
 
 ![1999 年的录像带，原片和修复后](https://raw.githubusercontent.com/swshuzi/rewindmax/main/images/demo-church-zh.webp)
 

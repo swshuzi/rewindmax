@@ -12,6 +12,10 @@ You do not need to know which setting does what. Open a video and RewindMax look
 
 Everything runs on your computer. Your videos are never uploaded.
 
+Watch it in 22 seconds (no sound):
+
+https://github.com/user-attachments/assets/2d051b8b-673a-4958-90e0-d175fd4c9ab0
+
 ## Interlacing lines, gone
 
 Old camcorders record the odd lines first, then the even ones. On a computer screen, everything that moves gets comb-like edges. Look at the number and the sleeve:
